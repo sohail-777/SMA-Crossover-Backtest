@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+# Only needed for --source yfinance (live data). Not needed for the CSV run.
+yfinance>=0.2.40
